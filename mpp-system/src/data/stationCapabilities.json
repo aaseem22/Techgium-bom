@@ -1,0 +1,44 @@
+{
+  "stations": [
+    {
+      "id": "S001",
+      "name": "Wiring Station",
+      "location": "Building A - Floor 1",
+      "materialsAvailable": [
+        { "materialId": "M101", "name": "Copper Wire", "quantity": 500, "unit": "m" },
+        { "materialId": "M102", "name": "Switch Module", "quantity": 150, "unit": "pcs" }
+      ],
+      "admin": {
+        "name": "Priya Sharma",
+        "email": "priya.wiring@company.com"
+      }
+    },
+    {
+      "id": "S002",
+      "name": "Assembly Station",
+      "location": "Building A - Floor 2",
+      "materialsAvailable": [
+        { "materialId": "M103", "name": "Circuit Breaker", "quantity": 80, "unit": "pcs" },
+        { "materialId": "M104", "name": "Contactor Relay", "quantity": 60, "unit": "pcs" },
+        { "materialId": "M105", "name": "Overload Protector", "quantity": 25, "unit": "pcs" }
+      ],
+      "admin": {
+        "name": "Rahul Verma",
+        "email": "rahul.assembly@company.com"
+      }
+    },
+    {
+      "id": "S003",
+      "name": "Testing Station",
+      "location": "Building B - Lab 3",
+      "materialsAvailable": [
+        { "materialId": "M106", "name": "Microcontroller Board", "quantity": 20, "unit": "pcs" },
+        { "materialId": "M107", "name": "Power Supply Unit", "quantity": 30, "unit": "pcs" }
+      ],
+      "admin": {
+        "name": "Anjali Patel",
+        "email": "anjali.testing@company.com"
+      }
+    }
+  ]
+}

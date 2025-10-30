@@ -1,0 +1,34 @@
+{
+  "products": [
+    {
+      "id": "P001",
+      "name": "Control Panel Assembly",
+      "description": "Electrical control panel used for automation systems.",
+      "requiredMaterials": [
+        { "materialId": "M101", "name": "Copper Wire", "quantity": 50, "unit": "m" },
+        { "materialId": "M102", "name": "Switch Module", "quantity": 10, "unit": "pcs" },
+        { "materialId": "M103", "name": "Circuit Breaker", "quantity": 4, "unit": "pcs" }
+      ]
+    },
+    {
+      "id": "P002",
+      "name": "Motor Starter Kit",
+      "description": "Starter kit for induction motors used in manufacturing units.",
+      "requiredMaterials": [
+        { "materialId": "M101", "name": "Copper Wire", "quantity": 30, "unit": "m" },
+        { "materialId": "M104", "name": "Contactor Relay", "quantity": 2, "unit": "pcs" },
+        { "materialId": "M105", "name": "Overload Protector", "quantity": 1, "unit": "pcs" }
+      ]
+    },
+    {
+      "id": "P003",
+      "name": "PLC Module",
+      "description": "Programmable Logic Controller system for industrial use.",
+      "requiredMaterials": [
+        { "materialId": "M106", "name": "Microcontroller Board", "quantity": 1, "unit": "pcs" },
+        { "materialId": "M107", "name": "Power Supply Unit", "quantity": 1, "unit": "pcs" },
+        { "materialId": "M102", "name": "Switch Module", "quantity": 6, "unit": "pcs" }
+      ]
+    }
+  ]
+}
